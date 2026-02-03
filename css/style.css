@@ -1,0 +1,168 @@
+/*base*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #FF6A6A; /* Tutto bianco */
+    color: #FFFBF1;
+    line-height: 1.6;
+}
+
+/*absolute*/
+body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*rettangolo bianco*/
+body::before {
+    content: "";
+    position: absolute; 
+    left: 5vw;        
+    top: 0%;        
+    bottom: 0%;      
+    width: 2vw;         
+    background-color: #FFFBF1;
+    z-index: -1;
+}
+
+/*slides*/
+.slide {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh; /* Una slide per ogni schermata */
+    padding: 40px;
+    box-sizing: border-box;
+    width: 70%;
+}
+
+/*tipografia*/
+h1 {
+    font-size: clamp(2.5rem, 8vw, 4.5rem);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: clamp(1.8rem, 5vw, 2.8rem);
+    font-weight: 600;
+    margin-top: 0;
+}
+
+p {
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    max-width: 600;
+    color: #FFFBF1;
+}
+
+/*testo*/
+.content h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem); 
+    font-weight: 800;                     
+    text-transform: uppercase;         
+    margin-bottom: 5px;                   
+    color: #FFFBF1;
+}
+
+.content p {
+    font-size: clamp(1.8rem, 4vw, 2.5rem); 
+    font-weight: 800;                     
+    text-transform: lowercase;         
+    margin-bottom: 5px;                   
+    color: #FFFBF1;
+}
+
+.feature {
+    margin-bottom: 40px;
+}
+
+.feature h2 {
+    font-size: clamp(1.8rem, 4vw, 2.5rem); 
+    font-weight: 800; 
+    margin-bottom: 5px; 
+    color: #FFFBF1;
+
+    text-transform: lowercase; 
+}
+
+.feature h2::first-letter {
+    text-transform: uppercase;
+}
+
+.feature p {
+    font-weight: 600; 
+    margin-top: 0px;
+}
+
+p {
+    font-size: clamp(1.4rem, 3.5vw, 2rem); 
+    font-weight: 600; 
+    color: #FFFBF1;  
+    line-height: 1.8; 
+    max-width: 850px; 
+    margin-bottom: 30px;
+}
+
+/*img*/
+.slide-img {
+    width: 100%;             
+    max-width: 200px;        
+    height: auto;            
+    margin: 20px auto;     
+    display: block;          
+    
+    filter: invert(1); 
+    
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+
+/* L'animazione al tocco (hover) */
+.slide-img:hover {
+    filter: invert(1) !important; 
+    transform: scale(1.2); 
+}
+
+.slide1-img {
+    width: 100%;             
+    max-width: 200px;        
+    height: auto;            
+    margin: 20px auto;     
+    display: block;          
+    
+    filter: invert(1); 
+    
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+
+/* L'animazione al tocco (hover) */
+.slide1-img:hover {
+    filter: invert(1) !important; 
+    transform: scale(1.2); 
+}
+
+.slide2-img {
+    width: 100%;             
+    max-width: 350px;        
+    height: auto;            
+    margin: 20px auto;     
+    display: block;          
+    
+    filter: invert(1); 
+    
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+
+/* L'animazione al tocco (hover) */
+.slide2-img:hover {
+    filter: invert(1) !important; 
+    transform: scale(1.2); 
+}
